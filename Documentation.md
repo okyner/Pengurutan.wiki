@@ -4,6 +4,7 @@ def bubble_sort(data):
         for j in range(0, size - i - 1):
             if data[j] > data[j + 1]:
                 data[j], data[j + 1] = data[j + 1], data[j]
+
 """
 Fungsi ini adalah algoritma pengurutan menggunakan metode bubble sort. 
 Bubble sort bekerja dengan membandingkan setiap pasangan elemen secara berurutan 
@@ -15,6 +16,7 @@ def write_file(filename, data):
     with open(filename, 'w') as f:
         for item in data:
             f.write("%s\n" % item)
+
 """
 Fungsi ini adalah untuk menulis data ke dalam sebuah file dengan nama tertentu. 
 Fungsi write_file membuka file dengan mode menulis ('w'), lalu menuliskan setiap item 
@@ -26,6 +28,7 @@ Setelah selesai, file akan ditutup secara otomatis.
 def read_file(filename):
     with open(filename, 'r') as f:
         return [int(line.strip()) for line in f.readlines()]
+
 """
 Fungsi ini adalah untuk membaca data dari sebuah file dengan nama tertentu. 
 Fungsi read_file membuka file dengan mode membaca ('r'), lalu membaca setiap baris 
