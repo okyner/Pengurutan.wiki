@@ -1,9 +1,9 @@
-`def bubble_sort(data):
+def bubble_sort(data):
     size = len(data)
     for i in range(size):
         for j in range(0, size - i - 1):
             if data[j] > data[j + 1]:
-                data[j], data[j + 1] = data[j + 1], data[j]`
+                data[j], data[j + 1] = data[j + 1], data[j]
 """
 Fungsi ini adalah algoritma pengurutan menggunakan metode bubble sort. 
 Bubble sort bekerja dengan membandingkan setiap pasangan elemen secara berurutan 
